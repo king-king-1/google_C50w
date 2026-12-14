@@ -1,0 +1,191 @@
+
+
+
+.all_page{
+display:flex;
+justify-content: space-between;
+}
+
+.tool_bar {
+
+background-color: #F8F9FA;
+display:flex;
+flex-direction: column;
+justify-content: space-between;
+margin:0;
+padding:0px 0px;
+  border-right: 1px solid #dadce0;
+height:90vh ;}
+
+.tool_bar_top {
+display:flex;
+flex-direction: column;
+align-items:center;
+gap :8px;}
+
+.tool_bar_bottom {
+display:flex;
+flex-direction: column-reverse;
+/*justify-content: flex-end;*/
+align-items:flex-end;
+gap :8px;
+}
+
+.main_page{
+display:flex;
+justify-content: space-between;
+flex-direction: column;
+}
+.central_div{
+display:block;
+justify-content: space-between;
+}
+.top_bar {
+display:flex;
+justify-content: flex-end;
+align-items: center;
+}
+.image_div ,  .search_div  , .button_div  , .langage_div ,#serch_box_and_elemnts{
+display:flex;
+justify-content: center;
+align-items: center;
+padding-right: 25vh;
+/*padding-left: 4vh;*/
+}
+#other_buttons{
+justify-content: flex-end;
+padding-right: 0px;
+margin-right: 0px;
+}
+#image_button {
+  margin-left: 41vh  ;
+}
+
+.languge_div{  
+  margin-left: 70vh  ;}
+.place_div{padding-top: 15vh;}
+
+.place_div{
+display:flex;
+justify-content:flex-start;
+}
+a{ padding:10px;
+color:black; 
+text-decoration: none;}
+#languge_link{ color: blue;}
+
+
+
+
+.botton_bar{
+display:flex;
+  border-top: 1px solid #dadce0;
+justify-content: space-between;
+align-items: flex-end;
+margin-top: auto;
+}
+
+.botton_bar_right{
+
+display:flex;
+justify-content: flex-end;
+margin-top: 20px;
+
+}
+
+.botton_bar_left{
+margin-right: 120vh;
+display:flex;
+justify-content: flex-start;
+margin-top: 20px;
+
+}
+
+
+img{
+  height: 20px;
+  width: 20px;
+  /*margin: 20px;*/
+}
+
+.search{
+margin:2vh 5vh;
+
+}
+#googleImageBig{
+
+  height: 25vh;
+  width: 78vh;
+}
+button{
+  background-color: #F8F9FA;
+margin:10px;
+border:0px none ;
+border-radius: 8px; 
+background-color: transparent;
+}
+#mic{
+
+}
+
+
+input{border: 0px none;
+padding: 5px 4vh;  font-size: 16px;
+margin-left: 0px;}
+
+input:focus {border: none;outline: none}
+input:hover {border: none;outline: none;}
+#search_button{margin-right:0px; padding-right: 0px;}
+
+#lens{
+padding-right: 0px; 
+margin-right: 5px; 
+padding-left: 1px; 
+margin-left: 4px; 
+
+}
+#mic { 
+padding-right: 1px; 
+margin-right: 1px; 
+padding-left: 10px; 
+margin-left: 1px; 
+}
+
+
+
+#serch_box_and_elemnts{
+padding: 1px 30px 1px 100px;
+margin:20px;     
+border :1px solid #dadce0;
+border-radius: 8px; 
+
+}
+.butttons{
+
+  text-align: center;
+   padding:5px 5px ;
+  background-color:#e3dede;
+  border :1px solid #dadce0;
+
+
+}
+button:hover {
+  background-color: #c2bebe;
+    border: 1px solid #dadce0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  color: #202124;
+}
+button:active {
+  background-color: #8f8b8b;
+  transform: scale(0.98); }
+#Lucky{
+  margin-top: 0px;
+  padding:7px 5px 5px 5px ;
+
+}
+.free_image{
+  border-radius: 80%;
+  object-fit: cover;
+
+}
+
